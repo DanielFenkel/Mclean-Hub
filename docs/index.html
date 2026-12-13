@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>McLean Packaging Industry Information Hub</title>
+  <meta name="description" content="Daily packaging industry news: M&A, disruptions, earnings, innovation and regulation.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body data-page="home">
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand">
+        <a class="logo" href="index.html"><img src="logo.png" alt="McLean Packaging Corporation"></a>
+        <div>
+          <h1>McLean Packaging Industry Information Hub</h1>
+          <p class="tagline">Packaging industry news from the past two weeks, updated every morning</p>
+        </div>
+      </div>
+      <div class="hero-bar">
+        <p id="updated" class="updated">Loading…</p>
+        <label class="day-pick"><span class="sr">Day</span><select id="day"></select></label>
+      </div>
+      <form id="searchForm" class="search" role="search">
+        <input id="search" type="search" placeholder="Search all stories: a company, a material, a country…" aria-label="Search all stories">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="stats" id="stats" aria-label="Summary"></section>
+
+    <section class="browse" aria-label="Browse">
+      <div class="chip-row" id="continentChips"><span class="chip-label">By region</span></div>
+      <div class="chip-row" id="segmentChips"><span class="chip-label">By segment</span></div>
+    </section>
+
+    <section id="sections" class="sections"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      Stories are collected automatically from packaging trade publications and Google News, then tagged by topic, segment, region and company.
+      <a href="browse.html">Browse every story →</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

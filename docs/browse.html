@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse stories · McLean Packaging Industry Information Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body data-page="browse">
+  <header class="hero small">
+    <div class="wrap">
+      <a class="back" href="index.html" id="backLink">← Back to the hub</a>
+      <div class="brand">
+        <a class="logo" href="index.html"><img src="logo.png" alt="McLean Packaging Corporation"></a>
+        <div>
+          <p class="kicker">McLean Packaging Industry Information Hub</p>
+          <h1 id="pageTitle">All stories</h1>
+        </div>
+      </div>
+      <p id="updated" class="updated">Loading…</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <details class="filters" id="filters" open>
+      <summary>Filters <span id="activeCount" class="pill"></span></summary>
+      <div class="filter-grid">
+        <label class="field"><span>Day</span><select id="day"></select></label>
+        <label class="field"><span>Topic</span><select id="category"><option value="">All topics</option></select></label>
+        <label class="field"><span>Segment</span><select id="segment"><option value="">All segments</option></select></label>
+        <label class="field"><span>Region</span><select id="continent"><option value="">All regions</option></select></label>
+        <label class="field"><span>Company</span><select id="company"><option value="">All companies</option></select></label>
+        <label class="field wide"><span>Search</span><input id="search" type="search" placeholder="Headline, snippet, source…"></label>
+        <div class="filter-actions">
+          <label class="check"><input id="newOnly" type="checkbox"> New today only</label>
+          <button id="reset" type="button" class="link-btn">Clear filters</button>
+        </div>
+      </div>
+    </details>
+
+    <p id="count" class="count"></p>
+    <section id="results" class="list"></section>
+    <div class="more-wrap"><button id="loadMore" type="button" class="btn" hidden>Show more stories</button></div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap"><a href="index.html">← Back to the hub</a></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
