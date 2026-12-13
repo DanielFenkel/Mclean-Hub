@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "last_updated": "2026-12-13T17:14-05:00",
+ "last_updated": "2026-12-13T17:57-05:00",
  "days_back": 14,
  "categories": [
   "M&A and deals",
@@ -87,7 +87,7 @@
   {
    "name": "Google News: \"corrugated\" OR \"folding carton\"",
    "status": "OK",
-   "details": "59 items, 59 from the last 14 days"
+   "details": "58 items, 58 from the last 14 days"
   },
   {
    "name": "Google News: \"packaging\" plant closure",
@@ -102,7 +102,7 @@
   {
    "name": "Google News: site:packaging-gateway.com",
    "status": "OK",
-   "details": "27 items, 27 from the last 14 days"
+   "details": "26 items, 26 from the last 14 days"
   }
  ],
  "articles": [
@@ -123,6 +123,26 @@
    ],
    "companies": [
     "Clearwater Paper"
+   ],
+   "continent": "North America",
+   "snippet": "",
+   "new": true
+  },
+  {
+   "title": "ProAmpac grows flexible packaging footprint with TCP deal",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWFBnOWNWTi1fTjNrVVdkcXM2QXN4M2s2YjJFbkVra2RxVFFVQl9Ib21UQVBmQUVfMU54Ml9QMmllbGtWM3k2M2psek5GQ2g4ZVlDSkx4SkJBTmEyX1ZhUkhSNk5pc1dLbDdkUnROSW15bmotenV3M1JhQnRDWEF5ZE5TNXZfWkZkcHUtT0FqYWMyVmVJSzlV?oc=5",
+   "sources": [
+    "Design World"
+   ],
+   "date": "2026-12-13",
+   "categories": [
+    "M&A and deals"
+   ],
+   "segments": [
+    "Flexible"
+   ],
+   "companies": [
+    "ProAmpac"
    ],
    "continent": "North America",
    "snippet": "",
@@ -541,24 +561,6 @@
    "new": true
   },
   {
-   "title": "Seven forces set to reshape packaging in 2027",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTVTSHBaSXpyRGFQRS1JWjl4dTlobG5BYkFsU3lydElRZ2hFUGQ3d3B3MHgtbDJzdHBldjdvYXV3RUlnMHJOUUdERWotQjRDMjRYdzQ2OWNxdlpvUUh5aWtJYnkwMWdnZURfYVl3SnFUcE1zeGlIYzhMTnNjM3FxVC10bHhhb1NUaE10ME5LQzZxUk0?oc=5",
-   "sources": [
-    "Packaging Gateway"
-   ],
-   "date": "2026-12-10",
-   "categories": [
-    "Other"
-   ],
-   "segments": [
-    "Other"
-   ],
-   "companies": [],
-   "continent": "Not specified",
-   "snippet": "",
-   "new": true
-  },
-  {
    "title": "Silgan Holdings Inc. Subsidiary Executes Share Purchase Agreement for Acquisition of Trivium Packaging B.V.",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXE3dmJQUXV1TDhaUDg5VzBvYmdNRU5TYkF6eUVNZksyUUFmbEJ6Vk9iZUg0WmdXOHFpaVVRc3g2cV9tQXUza1ZENi1id1hudFQzeTlQOFRlaWZlTzItUXRvRHlCNTdEM19yRFV5UjBnWU15b1Q4LXJzNWJxNWNQcXBTN1VOc0h0TjhpMm1wV3lUbndVYmhtY0NadmNqa1pBLWxQeTM3aXg4OEkxbF81eVNWaGhnS1k?oc=5",
    "sources": [
@@ -576,26 +578,6 @@
     "Trivium Packaging"
    ],
    "continent": "Multi",
-   "snippet": "",
-   "new": true
-  },
-  {
-   "title": "ProAmpac grows flexible packaging footprint with TCP deal",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWFBnOWNWTi1fTjNrVVdkcXM2QXN4M2s2YjJFbkVra2RxVFFVQl9Ib21UQVBmQUVfMU54Ml9QMmllbGtWM3k2M2psek5GQ2g4ZVlDSkx4SkJBTmEyX1ZhUkhSNk5pc1dLbDdkUnROSW15bmotenV3M1JhQnRDWEF5ZE5TNXZfWkZkcHUtT0FqYWMyVmVJSzlV?oc=5",
-   "sources": [
-    "Design World"
-   ],
-   "date": "2026-12-10",
-   "categories": [
-    "M&A and deals"
-   ],
-   "segments": [
-    "Flexible"
-   ],
-   "companies": [
-    "ProAmpac"
-   ],
-   "continent": "North America",
    "snippet": "",
    "new": true
   },
@@ -998,6 +980,24 @@
    "new": true
   },
   {
+   "title": "International Packaging Films' subsidiary to acquire 5MW battery storage system",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0JoaURxMUIzc1NUSjNUWjlubF9Td3ZiYzlpbG15d05CZmlYdWx1S1RzbTd3b2ZHZEVhaEFsSWZuREdZXzBaSWxQdXBZdXpCcUZySEh5WWZkb2ZyYTNqNG1faGlibnVZUm1NM0ZKa1hrSDNDUlloLVZpVXBIcHdtbjdCcU9pbWlVYVJPNzJKRDY1Y1I5RlBTTlRZSlpGU1JYMkZUdkdVSWlidFh2MUNJ?oc=5",
+   "sources": [
+    "Mettis Global"
+   ],
+   "date": "2026-12-10",
+   "categories": [
+    "M&A and deals"
+   ],
+   "segments": [
+    "Flexible"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": true
+  },
+  {
    "title": "\"Discarded Corrugated Cardboard Is an ESG Textbook\"... Education Office Launches Locally Rooted Model",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LaTdCbV9NTUpKbHZLX3ByQTNzUkRwdk5JaDdySmIyLUhIMW1XNF94eFppUXJUWjQwT2JEb1dzdWg0YzIzcW56R2Y1ZjJuZ0hFTWNUQUNvY0hFZkFmSkRKUnRhZ0U?oc=5",
    "sources": [
@@ -1178,6 +1178,24 @@
    "companies": [],
    "continent": "Not specified",
    "snippet": "Christmas always inspires a wave of seasonal packaging, but what are the common threads running through this year’s selection? From reusable gifting formats and high-profile brand collaborations to packaging-themed ornaments, this edition of the Brief takes a bird’s eye view of the current market",
+   "new": true
+  },
+  {
+   "title": "Eckem Holdings: Lower packaging volumes and higher costs drove losses as diversification plans advanced",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOVNlbWhfcURrTjBKQkdjMzViNUg0NzFLYnpRUG9mMHVIM0hmM3pDOTdwdVQ5V2IyOXFtdUljNkF1aERnUjgwcnBwOWtaU29NeDJjc3Fta2llRjdJQ3Izc3JUX29jUXJUYnpNbVpxMlk3bVJUdlhSbmRRNjBCSHJVdDlYZGkxSGxBajJWMktwNGN4am5NcEh0WVBEbDR6TnNWemNzSlE5c2tMM1AtdFRFVDFVS1YyUTZXWUJ1RXliNjBqcFNjRW53TGJQSVVubUVLd0NxV2dDSTJqOXpJUi1KdG1hVkQ0RzljcFYyUmNHWEZwVmJRVVNkRVdncEstVkZEOTY3QnQydFl1RzU0U2t1Rm1MQQ?oc=5",
+   "sources": [
+    "TradingView"
+   ],
+   "date": "2026-12-09",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
    "new": true
   },
   {
@@ -1763,6 +1781,26 @@
    "new": true
   },
   {
+   "title": "Amcor (ASX:AMC): Packaging Costs Influence the Transition Period Outlook",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZE9vcUc2Y1ltQ05KZHlmMXhfNlhrM3M0MDQ3Y2c2RFNLZ0ZXOURZdWhiU0hvaFNZZE1odkpYZUNaOTFweTB0WEdKRGRObV9yRnl2T0dnZjNNZXBZUWlmazNZZnJDT3NCSWt1YWVaU0tDYVQ5Tk4xV3dHaF9QWVByU2NDTG9jUjFXU3BYcFE2b2pDWTdZSXgxVVJsZkVsOWtEdWhmWlRrS2g?oc=5",
+   "sources": [
+    "Kalkine"
+   ],
+   "date": "2026-12-07",
+   "categories": [
+    "Financials and earnings"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [
+    "Amcor"
+   ],
+   "continent": "Europe",
+   "snippet": "",
+   "new": true
+  },
+  {
    "title": "Food-processing waste shows potential for biodegradable active packaging",
    "link": "https://www.packaginginsights.com/news/food-processing-waste-shows-potential-for-biodegradable-active-packaging.html",
    "sources": [
@@ -2057,7 +2095,8 @@
    "title": "T T Ltd Commences Operations at New State-of-the-Art Corrugated Carton Manufacturing Facility in Avinashi",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU05xdnU3a29ONnY4S256dmVOMXdMMVROQjljeHczLVpNTHIybUN4MFg4d2Z0ZExJcmI1dmktRkVsNDlFWGtFNWlraUk2a2tLWFJodzVSQm15N1hGSGltTTdFOXQ1c2xfbGs5TnAwRURPRnRQd3Zna21rVVJadjA3cUtGbktmaW5qSVE?oc=5",
    "sources": [
-    "EquityBulls"
+    "EquityBulls",
+    "scanx.trade"
    ],
    "date": "2026-12-04",
    "categories": [
@@ -2132,8 +2171,7 @@
    "title": "TT Limited Starts Operations At New Corrugated Carton Plant In Avinashi, Tamil Nadu",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTm04M1dEbWlqM0tKQ2NwdmZVVzRlV1N6OFdhNE5zQWZ3SHNDRkRIaEFpS1p6UlYzOVQ2eno4RDlsVzdjTms5S3Myd3dZYkdwN1A4RXg5Z2pST2pOMWtjNWMwR0F0YmhzdHRmUl9zWDhoanVHeXRsTUpMN2RRZ1Z2SlY3OFFSZENvYzhLMzJwZTVFVHdQLWI4SWg1bV9IV3FIMjFBb25kYzliVm5a?oc=5",
    "sources": [
-    "Sahi",
-    "scanx.trade"
+    "Sahi"
    ],
    "date": "2026-12-04",
    "categories": [
