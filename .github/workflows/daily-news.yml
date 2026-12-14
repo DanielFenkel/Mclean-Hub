@@ -91,7 +91,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: Get the latest code (including today's news)
         uses: actions/checkout@v7
@@ -103,6 +103,22 @@ jobs:
         with:
           path: docs
 
+      # GitHub sometimes can't find the just-uploaded files for a few seconds
+      # ("No artifacts named github-pages were found"). So wait a moment,
+      # try to publish, and if that fails, wait 30 seconds and try once more.
+      - name: Give GitHub a moment to register the files
+        run: sleep 10
+
       - name: Publish to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait, then retry if publishing failed
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Publish to GitHub Pages (second try)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
