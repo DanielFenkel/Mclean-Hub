@@ -9,6 +9,8 @@ Stories that weren't there the day before get a **NEW** badge.
 On GitHub, it updates itself every morning at 7:00 AM New York time and keeps a
 30-day archive you can browse.
 
+https://github.com/DanielFenkel/Mclean-Hub 
+
 ## What's in this folder
 
 | Path | What it is |
