@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "last_updated": "2026-12-14T07:26-05:00",
+ "last_updated": "2026-12-14T11:29-05:00",
  "days_back": 14,
  "categories": [
   "M&A and deals",
@@ -67,7 +67,7 @@
   {
    "name": "Google News: \"packaging\" acquisition",
    "status": "OK",
-   "details": "67 items, 67 from the last 14 days"
+   "details": "66 items, 66 from the last 14 days"
   },
   {
    "name": "Google News: \"packaging\" merger",
@@ -77,17 +77,17 @@
   {
    "name": "Google News: \"packaging\" tariffs",
    "status": "OK",
-   "details": "42 items, 42 from the last 14 days"
+   "details": "41 items, 41 from the last 14 days"
   },
   {
    "name": "Google News: \"paperboard\" mill closure",
    "status": "OK",
-   "details": "3 items, 3 from the last 14 days"
+   "details": "5 items, 5 from the last 14 days"
   },
   {
    "name": "Google News: \"corrugated\" OR \"folding carton\"",
    "status": "OK",
-   "details": "55 items, 55 from the last 14 days"
+   "details": "57 items, 57 from the last 14 days"
   },
   {
    "name": "Google News: \"packaging\" plant closure",
@@ -97,15 +97,135 @@
   {
    "name": "Google News: site:paperage.com",
    "status": "OK",
-   "details": "12 items, 12 from the last 14 days"
+   "details": "13 items, 13 from the last 14 days"
   },
   {
    "name": "Google News: site:packaging-gateway.com",
    "status": "OK",
-   "details": "32 items, 32 from the last 14 days"
+   "details": "34 items, 34 from the last 14 days"
   }
  ],
  "articles": [
+  {
+   "title": "Researchers convert seaweed waste into bioplastic packaging films",
+   "link": "https://www.packagingeurope.com/researchers-convert-seaweed-waste-into-bioplastic-packaging-films/",
+   "sources": [
+    "Packaging Europe"
+   ],
+   "date": "2026-12-14",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Flexible"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Researchers at Hasanuddin University are converting cellulose from seaweed waste into bioplastic films with potential applications in dry packaging, secondary packaging, and wrapping. Carrageenan is an ingredient derived from seaweed. While it is often used in the food, cosmetics, and pharmaceutical industries, its production reportedly generates large amounts of solid",
+   "new": true
+  },
+  {
+   "title": "End of the Line Video Series: Hershey’s $2.8 Billion Protein Bet, EPR Pushes Flexibles Toward Paper, and Lights-Out Beer Distribution",
+   "link": "https://www.packworld.com/sustainable-packaging/video/22979551/end-of-the-line-video-series-hersheys-28-billion-protein-bet-epr-pushes-flexibles-toward-paper-and-lightsout-beer-distribution",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-14",
+   "categories": [
+    "Disruptions",
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Flexible",
+    "Wood/pallets"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Hear about why most manufacturers plan to adopt agentic AI and why messy data is the biggest thing in the way, how tariffs got built into costs instead of disrupting production, and how a beer distributor sends mixed pallets to a stretch wrapper by AMR. Plus, why Rockwell sells merch at Automation Fair.",
+   "new": true
+  },
+  {
+   "title": "Through the Line Podcast: Existing Equipment, Not Material Cost, is the Biggest Hurdle to Paper Packaging",
+   "link": "https://www.packworld.com/leaders-new/business-drivers-specialty/package-design/podcast/22979985/through-the-line-podcast-existing-equipment-not-material-cost-is-the-biggest-hurdle-to-paper-packaging",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-14",
+   "categories": [
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Are pharmaceutical blister packs carrying more barrier than they need, and is that what's holding back sustainable materials?",
+   "new": true
+  },
+  {
+   "title": "Orange juice launched in aluminium-free aseptic cartons",
+   "link": "https://www.packagingeurope.com/orange-juice-launched-in-aluminium-free-aseptic-cartons/",
+   "sources": [
+    "Packaging Europe"
+   ],
+   "date": "2026-12-14",
+   "categories": [
+    "Innovation and new products"
+   ],
+   "segments": [
+    "Folding carton"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "Biocoop cooperative, LSDH and SIG have unveiled an organic orange juice packed in SIG Terra Alu-free + Full barrier aseptic cartons in France. It removes the aluminium foil traditionally used in aseptic cartons for sensitive products such as juices. The carton reportedly will keep the product safe for up to",
+   "new": true
+  },
+  {
+   "title": "DRS boosts Europe’s aluminium drinks can recycling rate to 76.5%",
+   "link": "https://www.packagingeurope.com/drs-boosts-europes-aluminium-drinks-can-recycling-rate-to-76-5/",
+   "sources": [
+    "Packaging Europe",
+    "Packaging Gateway"
+   ],
+   "date": "2026-12-14",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Metal"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "The recycling rate for aluminium beverage cans reached 76.5% across the European Union, United Kingdom, Switzerland, Norway, and Iceland in 2024, according to the latest data from Metal Packaging Europe and European Aluminium . The data points to year-on-year increases in the volumes placed on the market (3.",
+   "new": true
+  },
+  {
+   "title": "Norton Packaging and M&M Industries to merge to expand market reach",
+   "link": "https://www.packaginginsights.com/news/norton-packaging-mm-industries-merger.html",
+   "sources": [
+    "Packaging Insights",
+    "Chattanoogan.com Breaking News",
+    "Yahoo Finance",
+    "Plastics News",
+    "citybiz",
+    "Dealroom",
+    "Pulse 2.0"
+   ],
+   "date": "2026-12-14",
+   "categories": [
+    "M&A and deals"
+   ],
+   "segments": [
+    "Rigid plastic",
+    "Industrial/bulk"
+   ],
+   "companies": [],
+   "continent": "North America",
+   "snippet": "US-based rigid plastic packaging providers Norton Packaging and M&M Industries have entered a definitive agreement to merge, with no financial terms disclosed. With the deal, the companies aim to broaden their product offerings, expand their geographical reach, and serve a more diverse customer base through enhanced capabilities. Norton Packaging is a portfolio company of Platinum Equity, focused on plastic pails and containers.",
+   "new": false
+  },
   {
    "title": "Nomura Corporation pays ¥370mn cash for a gravure printer to bring packaging printing in-house",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORUJBOVpFczk4SDNrVFdCUEdjc2FHdGU3UlM3Z1Z1ZEFmRHM2Zzk0aGkyZGFUT2k3TVRxb0tUUjNBTkJDcXpCU04tZjV3dHM4dzdlZ0N1LWRIbFA5UFVsc2FRVXJ0SGUzeVBGQ2hyckxsZ1FQSTVWa3VRTmp0VVViV2hMQmZqQ3FF?oc=5",
@@ -125,24 +245,6 @@
    "new": true
   },
   {
-   "title": "DRS boosts Europe’s aluminium drinks can recycling rate to 76.5%",
-   "link": "https://www.packagingeurope.com/drs-boosts-europes-aluminium-drinks-can-recycling-rate-to-76-5/",
-   "sources": [
-    "Packaging Europe"
-   ],
-   "date": "2026-12-14",
-   "categories": [
-    "Regulation and sustainability"
-   ],
-   "segments": [
-    "Metal"
-   ],
-   "companies": [],
-   "continent": "Europe",
-   "snippet": "The recycling rate for aluminium beverage cans reached 76.5% across the European Union, United Kingdom, Switzerland, Norway, and Iceland in 2024, according to the latest data from Metal Packaging Europe and European Aluminium . The data points to year-on-year increases in the volumes placed on the market (3.",
-   "new": true
-  },
-  {
    "title": "Lactalis Australia unveils new packaging for Jalna brand",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTmYyVEFsdVNXbHFxbTVGREc2MXVYRVVDRlZtUjlGcE0waGl6SzJib214eERnQ18xQ0xTVXJ0c0JNRHJGN3Qtc1JiYU9OQ1lyUDNGR3ZiTkVVcV9SYWFsM3YzT2N5S2hzR2NRaE1BRFpyczJQRmtpOU9rUHdXc1dmUDBvQ09qSHJiTzlrV0JJckJlYzQ?oc=5",
    "sources": [
@@ -159,31 +261,6 @@
    "continent": "Asia",
    "snippet": "",
    "new": true
-  },
-  {
-   "title": "Norton Packaging and M&M Industries to merge to expand market reach",
-   "link": "https://www.packaginginsights.com/news/norton-packaging-mm-industries-merger.html",
-   "sources": [
-    "Packaging Insights",
-    "Yahoo Finance",
-    "Chattanoogan.com Breaking News",
-    "Plastics News",
-    "citybiz",
-    "Dealroom",
-    "Pulse 2.0"
-   ],
-   "date": "2026-12-14",
-   "categories": [
-    "M&A and deals"
-   ],
-   "segments": [
-    "Rigid plastic",
-    "Industrial/bulk"
-   ],
-   "companies": [],
-   "continent": "North America",
-   "snippet": "US-based rigid plastic packaging providers Norton Packaging and M&M Industries have entered a definitive agreement to merge, with no financial terms disclosed. With the deal, the companies aim to broaden their product offerings, expand their geographical reach, and serve a more diverse customer base through enhanced capabilities. Norton Packaging is a portfolio company of Platinum Equity, focused on plastic pails and containers.",
-   "new": false
   },
   {
    "title": "Clearwater Paper launches recyclable kraft folding cartonboard",
@@ -611,24 +688,6 @@
    "new": false
   },
   {
-   "title": "Corrugated Packaging Market Outlook 2036: Valuation Projected",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejBrYS1Oc3hhNWpXaGl5N0hydmYxeTR6UXZYb0p0UG1SSkhucDhMaUxicTVNM1dkblNaMjZpRFQ4Y2xKUEhpWWZ5dTQzd1hUYlk0NUdRaXpNWGxlVFFhY2VqaWRGSlJPN3JSdmJIR18yZDdBTklxc1NTY3FuV2lTQ1Q1UGx5czBHVmdzODRONGlSVW5BM2NvVmwyREo?oc=5",
-   "sources": [
-    "openPR.com"
-   ],
-   "date": "2026-12-11",
-   "categories": [
-    "Financials and earnings"
-   ],
-   "segments": [
-    "Corrugated"
-   ],
-   "companies": [],
-   "continent": "Not specified",
-   "snippet": "",
-   "new": false
-  },
-  {
    "title": "Sluggish Ambient Milk Market Drags Down Greatview Packaging, Leading Milk Carton Manufacturer",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DLW9xclI1TUpMWVRSNHdXWWZWb2tYbVlvdjFvZUlpYVBUQVpFYnNjcG5OWVBFY2pLQzR3dlRRaEtnNWNpNF9zMi0zUmhONWNucjA0?oc=5",
    "sources": [
@@ -645,25 +704,6 @@
    "continent": "Not specified",
    "snippet": "",
    "new": false
-  },
-  {
-   "title": "Sweep introduces AI-powered US packaging EPR reporting tool",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hUjROdEhheTRMZTBGMmZlSUNuY3lsNm52LVlkXzY4ZklYWW5wYjB4bDFmaW9hUXdsbl8wZWRzelEyTGl5OHd1YnR1UlpXWnBzNXM4cGRFQnB1QVkyY3BmVkdYcV8xVlFTa1dFcG5xX2RZSG9pckE?oc=5",
-   "sources": [
-    "Packaging Gateway"
-   ],
-   "date": "2026-12-11",
-   "categories": [
-    "Innovation and new products",
-    "Regulation and sustainability"
-   ],
-   "segments": [
-    "Other"
-   ],
-   "companies": [],
-   "continent": "North America",
-   "snippet": "",
-   "new": true
   },
   {
    "title": "Tomoku to take 64% of Vietnam packaging holding company, closing planned for March 2027",
@@ -833,6 +873,26 @@
     "Clearwater Paper"
    ],
    "continent": "North America",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Corrugated To Return As Part Of FESPA 2028 In Milan - THE PACKMAN",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyOWpYMDROdUQyOFNtMzFyNElpU2lGLUQxVVpxWUxXR014RWhGYk5tamtIaWQ0ckdEWW5fdkk3RnExODBFRnlubDNkMmZha0xVYkllSHd4XzlrWmk2cVlrVEQ0aUR6LWhHalQ0RVdkUHV0Y1NRR1p6ODJ2S245LWfSAYQBQVVfeXFMTm4wSXZyUG5wbFYwQURuSUk5dnRtTlphdDFqcDdCSVZNN1hENHdQa3gwZllZM01RN0txeFNfV1VZVHBtNjlQUW55RlhEalpBN3FfRHpRejdWLW93YW1fVTVFbmNPTTQ3QlFiM0xCblFEX1F2NmNRVjExRmhhYjlkTWRlbU1x?oc=5",
+   "sources": [
+    "the packman",
+    "Print Monthly",
+    "Indian Printer & Publisher"
+   ],
+   "date": "2026-12-11",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Europe",
    "snippet": "",
    "new": false
   },
@@ -1065,6 +1125,26 @@
    "new": false
   },
   {
+   "title": "Clearwater Paper Expands Product Portfolio by Launching New CUK Brand NOVARA™",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFdrQndYdGcwNENTU2pzY1ctRlYxclhvVWJYY29hcEI0ZmhCaW5BTWdqSzlNc0ZoaVJJTE1PYTNOTWphcWRGUUktOVlndFg1UVdEdjJxUFRPbkJsWUlZMFV3eWs1amdIRDBWMFdPdERzQzdyanpTUnc0d2kwMzRZQ1FfZlFWbGFKc2VmVTJQN0FnOEpYY3l0d3llMUpMSXl3N0UxS29jZ3ptQ1N3N21lMV9aNU5wbUcxSzJEazFfbkpmelJaYXJxX2VaMTZHZw?oc=5",
+   "sources": [
+    "Business Wire"
+   ],
+   "date": "2026-12-10",
+   "categories": [
+    "People and facilities"
+   ],
+   "segments": [
+    "Folding carton"
+   ],
+   "companies": [
+    "Clearwater Paper"
+   ],
+   "continent": "North America",
+   "snippet": "",
+   "new": true
+  },
+  {
    "title": "Orkka reveals 3D paper honeycomb system for parcel packaging",
    "link": "https://www.packagingeurope.com/orkka-reveals-3d-paper-honeycomb-system-for-parcel-packaging/",
    "sources": [
@@ -1097,25 +1177,6 @@
    ],
    "companies": [],
    "continent": "Not specified",
-   "snippet": "",
-   "new": false
-  },
-  {
-   "title": "Corrugated To Return As Part Of FESPA 2028 In Milan - THE PACKMAN",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyOWpYMDROdUQyOFNtMzFyNElpU2lGLUQxVVpxWUxXR014RWhGYk5tamtIaWQ0ckdEWW5fdkk3RnExODBFRnlubDNkMmZha0xVYkllSHd4XzlrWmk2cVlrVEQ0aUR6LWhHalQ0RVdkUHV0Y1NRR1p6ODJ2S245LWfSAYQBQVVfeXFMTm4wSXZyUG5wbFYwQURuSUk5dnRtTlphdDFqcDdCSVZNN1hENHdQa3gwZllZM01RN0txeFNfV1VZVHBtNjlQUW55RlhEalpBN3FfRHpRejdWLW93YW1fVTVFbmNPTTQ3QlFiM0xCblFEX1F2NmNRVjExRmhhYjlkTWRlbU1x?oc=5",
-   "sources": [
-    "the packman",
-    "Print Monthly"
-   ],
-   "date": "2026-12-10",
-   "categories": [
-    "Other"
-   ],
-   "segments": [
-    "Corrugated"
-   ],
-   "companies": [],
-   "continent": "Europe",
    "snippet": "",
    "new": false
   },
@@ -1904,6 +1965,25 @@
    "continent": "Europe",
    "snippet": "Solgelica has equipped online UK flower delivery company Bunch with fiber-based PFAS-free packaging. The solution is said to be the “first in the world,” creating a hydration system for flowers to enable them to travel in water without the need for any plastic. The packaging material is engineered from silica sand extracted from crushed rock and combined with unmodified natural materials through the sol-gel process.",
    "new": false
+  },
+  {
+   "title": "UK deposit return scheme to pay shoppers 20p for bottles and cans",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQl9YeG9MRlEzSkNEUmQzd3Vna3dlT1Z1S19velJDT0hvLXA4V2sxYU1EX253YU5GOHBkUnBCMUVmYWdqYXNLYXNabWo4dFh0SzRqUjE2R1ZYMDUxb2MzZmFVaVdIUkk2RXNld0lQM2RqS3FmbEVSMDJGNlJNMjVPWHAyZFZ5c1ktNTd0cEpRaW8xTDF3YzZmOTMybDI2LUNsZnFTUWx1Yl8?oc=5",
+   "sources": [
+    "Packaging Gateway"
+   ],
+   "date": "2026-12-07",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Rigid plastic",
+    "Metal"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "",
+   "new": true
   },
   {
    "title": "Are packaging factories ready for the AI revolution?",
@@ -2898,24 +2978,6 @@
    "new": false
   },
   {
-   "title": "Uchampak moves gull-wing corrugated pizza box into volume production",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSG9wQmM4U2h5RHhDN0JZWnlKOXE0amR6TGg1LWtwV2ZnZjUxME4xRzBzNGM3dTFqdkhwdHYxaGNCVktNZWRlZnVKclJZeVpSMnRNX0x1aFZlS29paTQxenNCdk03YjVpcHlrYVBUM1U5RXFLT1pVeVJFMXBtZkwtRFZqcG1DVUV4?oc=5",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "date": "2026-12-01",
-   "categories": [
-    "Other"
-   ],
-   "segments": [
-    "Corrugated"
-   ],
-   "companies": [],
-   "continent": "Not specified",
-   "snippet": "",
-   "new": false
-  },
-  {
    "title": "Online packaging supplier marks more than 25 years of selling to US businesses entirely over the internet",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY3FVem9DS2ZmeEI1bldvRUtUWHZlR0xGZG85cDVhM3lmNTg2dXl4djYzTjkxVzdVbmtKbDRKRE5sSTVDVkEtSHNvN1VrZE9pMWJVLWk5WnNJTkwyYVl1bl9ieUJuSHNYaURvLThET3pQTXh3MkJQOU1VNWstME9tTzNiTzA3ZHY1M0VZemNhWUMwN3MtTzJVaEEzS3VYX1FOYThOUllIV1RPVHRnRldJaGNkcVlvcnl4YXJvME40djU1ODBQZHE2LVhma0wyWkl0a1lxOC1oeEpEZVNoOG1hYWNzRGZlc1BXQXdhWDZB?oc=5",
    "sources": [
@@ -2934,6 +2996,24 @@
    "new": false
   },
   {
+   "title": "Uchampak moves gull-wing corrugated pizza box into volume production",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSG9wQmM4U2h5RHhDN0JZWnlKOXE0amR6TGg1LWtwV2ZnZjUxME4xRzBzNGM3dTFqdkhwdHYxaGNCVktNZWRlZnVKclJZeVpSMnRNX0x1aFZlS29paTQxenNCdk03YjVpcHlrYVBUM1U5RXFLT1pVeVJFMXBtZkwtRFZqcG1DVUV4?oc=5",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "date": "2026-12-01",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
    "title": "A J Packaging Launches ₹54 Crore SME IPO, Check Price Band, Lot Size And Key Details",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT0lLVFZpZG1PdG52OVNMV2NrWVJzd2E2OGxhX0ViY1FzdWdiNnFtZTZSbnVFRlNCelJnRDlOUzR4Y3ViQmVtY3JXcS1RWnVfWDRjcGM4b2xNSEZVY1dFdGI2OWVQSkM2SWRHT0VRTEttRExUdTU3LUhid3Jpb1Y5RnYwZUQ2LVZmaVFqOW1YTGNPUTlibTNldkdELW9LQVhpYnZYcjdrN3dOaTY5Ujdrdnd1WHFKdllUSXRyTFN5VdIBxAFBVV95cUxNVzdTTDhKNGJJSGVlallPUTByQ2htWExTSVFoZ2RRdHN2T2lYcW4zVDdsdVl3bjhWVDJRcHBFYUZEZGpYMjdocnpXbElmSGlZRDl6ZndCM0tUTUZsWjRCcVpiNGxNMXI2cFBUTmpKeVo0TGtzbVB2NzlTTTNFLW5RQXdtaDNlTm8zdUFlSUVtUDRrVHQxQnpLd3pjWnNqNWFrbERJQklicjJ2MUtoRWtXeHcycjRjaEZBbDN0N0xNYVhwcldW?oc=5",
    "sources": [
@@ -2946,25 +3026,6 @@
    ],
    "segments": [
     "Other"
-   ],
-   "companies": [],
-   "continent": "Not specified",
-   "snippet": "",
-   "new": false
-  },
-  {
-   "title": "Award-winning corrugated pizza box ready for restaurant chains",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTN1S2lBekpUZ0lZOERLRlhPT0lELW1DamVvNmd3cF9rM3FjT3BCWGRLLWVHR0NBak5UT0YyRmxJUnNOZzYxOE1BZHEyLURZc2NkZjFMbDVlRWJpcUR0MGx0Q3RpTDFJTFRsSTF3VEtpTzVodDRuaTRReE0zbnF0U0t3bG90SVR2WU1uNy1PTEpVeDdBN2hHc0t2Y3hLem05MzVYTw?oc=5",
-   "sources": [
-    "PULPAPERnews.com",
-    "Yahoo Finance"
-   ],
-   "date": "2026-12-01",
-   "categories": [
-    "Other"
-   ],
-   "segments": [
-    "Corrugated"
    ],
    "companies": [],
    "continent": "Not specified",
