@@ -1,0 +1,1531 @@
+{
+ "date": "2027-01-02",
+ "last_updated": "2027-01-02T07:24-05:00",
+ "days_back": 14,
+ "categories": [
+  "M&A and deals",
+  "Disruptions",
+  "Financials and earnings",
+  "People and facilities",
+  "Innovation and new products",
+  "Regulation and sustainability",
+  "Other"
+ ],
+ "segments": [
+  "Corrugated",
+  "Folding carton",
+  "Rigid/set-up box",
+  "Flexible",
+  "Rigid plastic",
+  "Metal",
+  "Glass",
+  "Wood/pallets",
+  "Industrial/bulk",
+  "Molded fiber",
+  "Other"
+ ],
+ "continents": [
+  "North America",
+  "South America",
+  "Europe",
+  "Asia",
+  "Africa",
+  "Multi",
+  "Not specified"
+ ],
+ "feeds": [
+  {
+   "name": "Packaging Strategies",
+   "status": "OK",
+   "details": "30 items, 9 from the last 14 days"
+  },
+  {
+   "name": "Packaging Strategies (Paperboard/Corrugated/Cartons)",
+   "status": "OK",
+   "details": "30 items, 0 from the last 14 days"
+  },
+  {
+   "name": "Packaging Dive",
+   "status": "OK",
+   "details": "10 items, 7 from the last 14 days"
+  },
+  {
+   "name": "Packaging World",
+   "status": "OK",
+   "details": "25 items, 20 from the last 14 days"
+  },
+  {
+   "name": "Packaging Europe",
+   "status": "OK",
+   "details": "15 items, 2 from the last 14 days"
+  },
+  {
+   "name": "Packaging Insights",
+   "status": "OK",
+   "details": "50 items, 10 from the last 14 days"
+  },
+  {
+   "name": "Google News: \"packaging\" acquisition",
+   "status": "OK",
+   "details": "59 items, 59 from the last 14 days"
+  },
+  {
+   "name": "Google News: \"packaging\" merger",
+   "status": "OK",
+   "details": "20 items, 20 from the last 14 days"
+  },
+  {
+   "name": "Google News: \"packaging\" tariffs",
+   "status": "OK",
+   "details": "54 items, 54 from the last 14 days"
+  },
+  {
+   "name": "Google News: \"paperboard\" mill closure",
+   "status": "FAILED",
+   "details": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22paperboard%22%20mill%20closure%20wh"
+  },
+  {
+   "name": "Google News: \"corrugated\" OR \"folding carton\"",
+   "status": "OK",
+   "details": "53 items, 53 from the last 14 days"
+  },
+  {
+   "name": "Google News: \"packaging\" plant closure",
+   "status": "OK",
+   "details": "20 items, 20 from the last 14 days"
+  },
+  {
+   "name": "Google News: site:paperage.com",
+   "status": "OK",
+   "details": "9 items, 9 from the last 14 days"
+  },
+  {
+   "name": "Google News: site:packaging-gateway.com",
+   "status": "OK",
+   "details": "15 items, 15 from the last 14 days"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Beer in PET Introduced into the Indian Beer Market",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ01uZ2VyM21oR3lNZmNuVEN5aDRCb3hOZHJIc3BNUHkyaHNRZTJtVC1MOUN2NzFlUnRocWc2QWs3R0RELUYxcWZHZVZxeWlLc25kLU1USU95VkdTeHBlaTZCdjFlSTIwWFZUdFprdC1BNUpQZVc4QWdMd2xwUFFPa21JNmVzWmp2Sjl5OXMwZ1ZoT1p0bDRmTElUZ0I3ckQ0a0wxc3Q3d2xNd0hqalBMdEUzQ3Q4YVVQRnJzdElUcmduTDd1?oc=5",
+   "sources": [
+    "Packaging Gateway"
+   ],
+   "date": "2027-01-01",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "Asia",
+   "snippet": "",
+   "new": true
+  },
+  {
+   "title": "Top Ten Articles of 2026, #2: Coca-Cola Trials Adhesive Dots in Place of Shrink Film",
+   "link": "https://www.packworld.com/trends/package-design/article/22980540/thepackhub-top-ten-articles-of-2026-2-cocacola-trials-adhesive-dots-in-place-of-shrink-film",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2027-01-01",
+   "categories": [
+    "Innovation and new products"
+   ],
+   "segments": [
+    "Flexible"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "See a few examples of packaging reduction from Coca-Cola, Lush, and Domaine des Herbauges from ThePackHub’s Innovation Zone.",
+   "new": true
+  },
+  {
+   "title": "Box Gluing Machines Market Growth to 2035 Supported by E-Commerce Packaging and Automation Demand",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZXVQSVNmS1pFdmtoYXhuOFpNN3FzMmRWaE1fMjNUaXpuaUZuZXVpTk1CT1d6dXdBN2dIQUo2by0xTlVWYV9UeTFTSWgwc3dCV3lsblVWbHNMLVBVN2IzS0xhY0ktcnQ4X3k1ZmI4OU5VRng3M2pPN2tXQ09xWHBxclZCOVZPTEQ1SlptUkJxVWRpekEtVURUQ1c0MTFmTmRTYmVsam5ZMEJSOWRMbUN4Rk44M0h3TEh0X3JPQmd0LUx3SEFBX3c?oc=5",
+   "sources": [
+    "IndexBox"
+   ],
+   "date": "2026-12-31",
+   "categories": [
+    "Innovation and new products"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": true
+  },
+  {
+   "title": "SMC Packaging Group names new president",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45TGd5YVRoTkNJTE05Nzd2NzROaEJqYV9ZWV9hSEl5M0w2WDFjRHlZTEZidUYtQWwtbC1tYlNwdzF2R0FxeENSLXp2TEU3SmpmakhsbmQtcnF3TXlFUWFySXd0TjI3N0tpcWRZbVRuZDhmSElLNTA2ZXRB?oc=5",
+   "sources": [
+    "Springfield Business Journal"
+   ],
+   "date": "2026-12-31",
+   "categories": [
+    "People and facilities"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": true
+  },
+  {
+   "title": "Muddy water being pushed beneath a black corrugated pipe",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQakhhekRyLXFVNXFybmVXSGtVV0RHOGVUeGZGc2swXy1DVm1lM3R4Ujl2VTA1Q2hVM3FtdlBWOFFFel96NFh1WHlGQzZ1SWZhSmpvUG1UTlZZQy1WN3JldkthWU1CTFhUUkNhdjZuRE5RRTgyLTdWUnZFNVh6NldTcm51cGxkenpkbGluNzgwcDVxeElKem5vUmp0Nm9WWnpxRm1zdkx6Sk82eV9EZXBFbHNxdGhyT1E?oc=5",
+   "sources": [
+    "NewsBreak: Local News & Alerts"
+   ],
+   "date": "2026-12-31",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Top Ten Articles of 2026, #3: As Walmart DCs Automate, Pack Developers Face New Forces, Standards",
+   "link": "https://www.packworld.com/trends/logistics-supply-chain/article/22980537/top-ten-articles-of-2026-3-as-walmart-dcs-automate-pack-developers-face-new-forces-standards",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-31",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "The emergence of layer-by-layer robotic depalletizing in Walmart DCs is exposing a new failure mode, sustained horizontal (side-to-side) compression. This signals broader shifts in how cases and shelf-ready packaging must be designed, tested, and validated for automated distribution.",
+   "new": false
+  },
+  {
+   "title": "Huhtamaki Cemosa acquisition: egg and fruit packaging",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSHh2bXVmSE84YVNRd0JTU0pUSWRNMG95MFRpMEQ2NnY0VWFyWTF1ZWNpeEJySzE0a2owUW45OFQzY1lyUXo1dWRRLW00N1psVkxHU1NWYVBwNjVneU9GeG95Y3Y0WWdRQ1JreGlkOA?oc=5",
+   "sources": [
+    "Grocery Trade News",
+    "FoodTechBiz"
+   ],
+   "date": "2026-12-31",
+   "categories": [
+    "M&A and deals"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [
+    "Huhtamaki"
+   ],
+   "continent": "Europe",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Workers facing redundancy as packaging factory in Wicklow goes on market for €850,000",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcVAxWTF2aDlPdmY5ejhMOWhZbThRNGJEdUNTd19YR29kUGtEcFpOQUhtRXczQV9DcHR6ZTFGdFhjM0N4TkNiMWFkSy1CQ1dES1h2eWw5T3FLOUNhenMwanVOT2Q5WVQ2Vk9TMGJ5ejNaVW1Zb0t6eGpRQURKU2FMQmJiSld1MXBoQVVyTjNnZ1ZBSW1OdG5ZbkRfV2tjeF9WT21zUzVpYjNJVV9Nak81TzBBNHc3eC1fRm56d0NiQXhkNEZ5TjJzam9PNkhyRjlvYk1BWUZ3Ykktdw?oc=5",
+   "sources": [
+    "Irish Independent"
+   ],
+   "date": "2026-12-31",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Ragu Packaging boosts corrugated print capacity with RMGT",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY0E1N01JcGxwRkxQTFlYQ0FqUHNPcUprUUpKXzVBZUtXanlrelNEU29kMlVOYVFXUk9Pa0xTMG5qWms5bUJqcG01aFo1RXNNY0NvMDlBSnVhajFJQWZaa1k2TXZMSHMzZ254TzZMX1VhS3luaWtySkhlcHVkLUl4Ykc3T0FFN083SG9vNldQR2dJY1N2M1VoNEp6OHhTa3JpVkp4dlFHX0NqT2Z5elo3eXdGUUhMNFk4?oc=5",
+   "sources": [
+    "PrintWeek India"
+   ],
+   "date": "2026-12-31",
+   "categories": [
+    "Disruptions"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "What Makes a Corrugated Box Cost Index Representative?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa3FyQXlSbVVQUDh3ckFuMTcxeE1tNDE2Zm9LcmJSb01TWFV5Z3VmWDQ0Mnhwc1A0bjdtMEFSVzlSaTY4cmlWRk5kVEpmdHYxeFNxM3o3NmYyQ2JERlJ5SXNBcTFoRmlacmM4MHczZTczM2c4NEtnczRTYTh2Ui1BX25aNGpmbERLODRDdmNGakjSAaABQVVfeXFMT3VZYThReGJaTE5uSXlOWUNNYkhDdTdOa3RXUjFoRzR1TEh1bXJHRjN0WTZ3RnZvQ3U0ZjAtcXFCU05zcEFhUmlGVXBKU1ZFS0dTSVpPVU1DMlhuNXNjX2NZWlphdXZfb2Q1cGJRaGlIWkVzWlBoWjZPNXAxMmRkdzNwT1BVaWFrQXdwazUwaVFOTGRycm50bUw3WUtDelRTRg?oc=5",
+   "sources": [
+    "ResourceWise"
+   ],
+   "date": "2026-12-30",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Investors Back Trioworld’s Move to Thinner Plastic Packaging",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLU56VGFDcTBHSlRlZmJsVS1DVHFIUUUzY2xncG0wdXdJSUVJYW8wZkZhRVdNbkVqMkVfMmppSTV2emtidzhNX3ZheHVjTkRHc3N4eThlR3dFaGJwMkJia0ZxSl9tQTZUSTVfUmFTelhhU01RVmYwZU1NRXE0V3p3UTh5Tk1lY3ZkY0RvZmoxZVI4ZmdvbkxiUUFiMmtibV91aEtHb00yVzc2dVZOcXlwUkdGWmg?oc=5",
+   "sources": [
+    "Environment+Energy Leader"
+   ],
+   "date": "2026-12-30",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": true
+  },
+  {
+   "title": "Huhtamaki buys Spain's Cemosa, adding €95M in fiber packaging sales",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmtWb2NBNWF4S3J2azZaZThkMDZFWmllVTVURVVTTHBxaXkxTzFUYl9Tdi1uclZIYXY3VDhPZEdqb2JteFhYMXBUTXJpWFZJWWpsS3kzdUpYTUgzdnVmZ05LYWplTzRuYVVHTHkzQ1VsM09sQzlERGpkQ0Z6ZFNEdEE4bmlQMURxRmJYNmdrZUJWRWhvYTd5NC1wc1FDMXZM?oc=5",
+   "sources": [
+    "Dealroom"
+   ],
+   "date": "2026-12-30",
+   "categories": [
+    "M&A and deals"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [
+    "Huhtamaki"
+   ],
+   "continent": "Europe",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Top Ten Articles of 2026, #4: Limited-run Heinz Adjustable-flow Lid Uses Rotating Core, Standard PP",
+   "link": "https://www.packworld.com/rigid/containers-closures/article/22980534/top-ten-articles-of-2026-4-limitedrun-heinz-adjustableflow-lid-uses-rotating-core-standard-pp",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-30",
+   "categories": [
+    "Disruptions",
+    "Financials and earnings",
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "The Love Lid is a two-part, patented closure that raises an internal core to widen flow across three settings. Kraft Heinz tells Packaging World the resin, recyclability, and 20-oz bottle all stay unchanged.",
+   "new": false
+  },
+  {
+   "title": "Aberdeen Group Announces Leadership Transition at Ex-pack Corrugated Cartons PLC: Sattar Kassim Retires as Chairman, Thulci Aluwihare Appointed",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZeWpMcFYyWm1UQTFDemozc2ZvUHZUb0pMVE16ekJIRm0xQzV0TVp2NlhXcjRZLXpNSUNSb01telRHdTBqT2NaZ09NZHpzclVDWWszTlZB?oc=5",
+   "sources": [
+    "Ada Derana Biz English"
+   ],
+   "date": "2026-12-30",
+   "categories": [
+    "People and facilities"
+   ],
+   "segments": [
+    "Corrugated",
+    "Folding carton"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Ragu Packaging’s new RMGT 10 6-color plus coater commissioned",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdlA5VENQWHNJZHlKcm82QmhvQkJpalhlckdILVZ2bTViSHVLM2FvTHhzNlJuOWNDN2xnRDEtUm1yWngyaHBuZlZMaTYtbkJsUFhkbUM1WlJOVHFJWmd5OWJBOXNCZnJUd2hqelN6NjhEUUZPd2tPMmFSM29mQ2s0dHB3RQ?oc=5",
+   "sources": [
+    "Packaging South Asia"
+   ],
+   "date": "2026-12-30",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": true
+  },
+  {
+   "title": "Can Corrugated Cardboard Shipping Boxes Balance Sustainability and Unit Cost in 2026?",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQRnZDdXM3UWI3Umg1QVM0akhqZXE1UnJwaTBjemwxc080bF9URlpra2U2M0ZFaUJhd3Uzck9ub1EyWkRmdFBxQ0ZOU3h4RjFwdURydWJnaW5OdmJrMmVQTzJMT3B3VHFtdk82MlJlTUNyZldfNFVkeDBLZlFyYkVwYW8tX0lCQTJ4ZnlXdTlET0pRckFDWnNMNEJiSldkaUpEN0h5MWxKSkVhRk5MSVZEdkdwQ0pUN3VhdkNvaDk3aXVIN0NwalgyXy1YM0FwWWQwYzRsR1ZJb3g1SmtWUVlTZlBzSkp0N1pHQnlUVkktak1PeUY4aHAtMDQ2Nlhyc1ZWYWhHNG9jbEZ5elQxaVRYUndFUHA?oc=5",
+   "sources": [
+    "WBOC TV"
+   ],
+   "date": "2026-12-29",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "CalRecycle conditionally approves packaging EPR program plan for 2027",
+   "link": "https://www.packagingdive.com/news/calrecycle-conditionally-approved-california-producer-responsibility-plan-packaging-sb54/886643/",
+   "sources": [
+    "Packaging Dive"
+   ],
+   "date": "2026-12-29",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "North America",
+   "snippet": "Four-and-a-half years after California adopted SB 54, Circular Action Alliance can largely move forward with implementation. But the PRO will have more work to do in 2027 to shore up distinct issues.",
+   "new": false
+  },
+  {
+   "title": "Top Ten Articles of 2026, #5: Kotex Moves to Cartons, Adds Dual-opening Design, in Portfolio-wide Pack Overhaul",
+   "link": "https://www.packworld.com/trends/package-design/article/22980531/top-ten-articles-of-2026-5-kotex-moves-to-cartons-adds-dualopening-design-in-portfoliowide-pack-overhaul",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-29",
+   "categories": [
+    "People and facilities",
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Folding carton",
+    "Flexible"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Kimberly-Clark’s Kotex transitions from plastic film polybags to recyclable cartons, introducing dual-panel opening, integrated windows, and premium finishes that are all engineered for improved in-home use, and machinability with existing automation equipment.",
+   "new": false
+  },
+  {
+   "title": "Through the Line Podcast: Top Episodes of 2026, #3: Clover Sonoma Cuts Plastic by 34K lb",
+   "link": "https://www.packworld.com/leaders-new/business-drivers-specialty/sustainability/podcast/22979506/through-the-line-podcast-top-episodes-of-2026-3-clover-sonoma-cuts-plastic-by-34k-lb",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-29",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Flexible"
+   ],
+   "companies": [],
+   "continent": "North America",
+   "snippet": "The #4 most downloaded episode: Senior editor Anne Marie Mohan talks with Pranav Goenka chief advisor, global program development at the Alliance to End Plastic Waste about the organization's U.S. Flexibles Program and its report on flexible packaging recycling.",
+   "new": false
+  },
+  {
+   "title": "The battle for the mono-material processing window",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXR6eGFpLVV3WEx4ZjdqaWlfaWZzSzdLWjVxVDNLa1NlaDFObllWLXI3YjhhTzZzOVRHSlZkREhrOHJNNV9PZUxuSGZqY3ZFeVVMSTMtSmJKdXNDNmt2bFVrb2dpb21TS1lXNlN3b2dCdlRxNW1Gd2NqUDRHa3dPZkd4SFhNQVhiem1nS2ZESGxoT1pzbDRUMThB?oc=5",
+   "sources": [
+    "Packaging Gateway"
+   ],
+   "date": "2026-12-28",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Flexible"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Packaging manufacturer Smurfit Westrock sells Maple Grove plant following St. Paul closure",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDc4UVg4cmlsOU56WEhrYzR1ZktHVWVDM1BvbzNTSWp0aFJvU0VqUDhtVXdNWVdtekx5WjNqb21JYTNuUmhVYzhxcldCZ2Z3Umc0WlhkQi1adjNNWjVGOEZSZ0h6T3p3NmQ0R1plWkRfY2daaG5DWDNGZUpkNzl3aW5zUUpyYXR6NWRBMHkwSzhRZ3FWcGE1YnFJQ3ZYTVkzUlE1YQ?oc=5",
+   "sources": [
+    "The Business Journals"
+   ],
+   "date": "2026-12-28",
+   "categories": [
+    "Disruptions"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [
+    "Smurfit Westrock"
+   ],
+   "continent": "North America",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Youngheung Electric Machinery - [New] Conveyor Dryer for Corrugated Boxes",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83NkNSZFNHNzkwdmJmLVYyVE80OXFYX1k2WHZZNmJXNTZpbFMwM01VNEs0emkxUDFwcW45Y3lWam9XQkFVcGVKcHgtaUZIbDhBMndOcXZrNURuSUI2NjRHMmZXWjkzcFhnamc?oc=5",
+   "sources": [
+    "다아라"
+   ],
+   "date": "2026-12-28",
+   "categories": [
+    "Innovation and new products"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Top Ten Articles of 2026, #6: Mars Building a ‘New Muscle’ with Chemistry to Address EPR, PPWR",
+   "link": "https://www.packworld.com/flexibles/article/22980530/top-ten-articles-of-2026-6-mars-building-a-new-muscle-with-chemistry-to-address-epr-ppwr",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-28",
+   "categories": [
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Flexible"
+   ],
+   "companies": [
+    "Mondi"
+   ],
+   "continent": "Europe",
+   "snippet": "Now that Mars files its own EPR reports as the obligated producer, its packaging specs ask suppliers what is in and not in, detailing every ink, coating, and adhesive. Mondi says mono-material swaps cost more at first, and Plug and Play says buyers won’t pay a sustainability premium for a less functional pack.",
+   "new": false
+  },
+  {
+   "title": "KushCo - Cannabis packaging and distribution",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5xcUVKWEIwU1ZUaFlhcHNYT2Fib0hReXp1eWFjc245dUhBQUl6SnpUakpKcjNBWE80OTh2cEtXYw?oc=5",
+   "sources": [
+    "yespress.io"
+   ],
+   "date": "2026-12-28",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "KCP NSE:KCP Closes Arakkonam Cement Packaging Facility",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN3dVRXdvbjVPMnZnQ1FHbHJoZ3BqZFVONEU5X1JSRTFpZ1BOeVliaUhLcFlYNG9TVXZaV2gzelphcTRULXRwVkhFcnhKNTNVcXY1eVhqa1pqZ2N5LUlDOUVzRWxSemlEN3JJd2llUnFPdktwV0ZXelV2WEstVFZmS3NqQ2xqU1NWN0t1djlrdTJMb3pnZFowT1VXRW54N3F4cEU5QVV2OXFNeW94TDdhU2gyZw?oc=5",
+   "sources": [
+    "Kalkine India"
+   ],
+   "date": "2026-12-28",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Siam Toppan establishes supply capabilities for paper-based PaperBlister packaging",
+   "link": "https://www.packagingstrategies.com/articles/106845-siam-toppan-establishes-supply-capabilities-for-paper-based-paperblister-packaging",
+   "sources": [
+    "Packaging Strategies"
+   ],
+   "date": "2026-12-28",
+   "categories": [
+    "Innovation and new products"
+   ],
+   "segments": [
+    "Folding carton"
+   ],
+   "companies": [
+    "Toppan"
+   ],
+   "continent": "Multi",
+   "snippet": "Combining North American packaging machinery engineering with Thai folding carton design, Toppan has produced PaperBlister, replacing conventional plastic shells packaging.",
+   "new": false
+  },
+  {
+   "title": "Tailim Packaging to supply certified circular-resource corrugated boxes for Daesang products",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzazNIeFowYlV5dEM4ZS1Va0pVYmZsQzN0UGdCOXBUQngtczFXZDhiaFotSHVxemVTU05ublJwNEx3blRpdnVwb3dUd19QTnRxYm5KMFVZOA?oc=5",
+   "sources": [
+    "헤럴드경제",
+    "Chosunbiz"
+   ],
+   "date": "2026-12-27",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Top Ten Articles of 2026, #7: Oregon's Packaging EPR Law Faces First Constitutional Trial Challenge",
+   "link": "https://www.packworld.com/sustainable-packaging/recycling/article/22980528/top-ten-articles-of-2026-7-oregons-packaging-epr-law-faces-first-constitutional-trial-challenge",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-27",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "North America",
+   "snippet": "As the first constitutional challenge to a state packaging EPR law reaches trial in Portland this week, the plaintiff trade association, a pro-recycling amicus, the PRO administering the program, a packaging supplier with its own consumer brand, and our resident Legal Side columnist each see different stakes for the producers paying the fees.",
+   "new": false
+  },
+  {
+   "title": "Top Ten Articles of 2026, #8: McKinsey on the Complicated Push for Sustainable Packaging",
+   "link": "https://www.packworld.com/sustainable-packaging/article/22980527/top-ten-articles-of-2026-8-mckinsey-on-the-complicated-push-for-sustainable-packaging",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-26",
+   "categories": [
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Consumers favor recyclable packaging, but price, performance, and regulation shape what’s feasible. New global data reveals where sustainability investments pay off—and where brands must navigate tradeoffs across materials, markets, and costs.",
+   "new": false
+  },
+  {
+   "title": "Top Ten Articles of 2026, #9: Danone’s Strategy to Build a Circular Packaging System",
+   "link": "https://www.packworld.com/sustainable-packaging/recycling/article/22980525/top-ten-articles-of-2026-9-danones-strategy-to-build-a-circular-packaging-system",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-25",
+   "categories": [
+    "People and facilities",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "In this Q&A, Danone's Kory Nook discusses navigating an evolving recycling system and the company's shift to PET packaging.",
+   "new": false
+  },
+  {
+   "title": "The Boxery Adds Expedited Production Options for Corrugated Shipping Boxes in Select Quantities",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYk4wcm9kaTk5ZmIwLVJoWHVDdlRPN2I1MnByNjdidTBBT0xhM2R2RnVYbG5HN2tybVFEV21ac2RIc1FjcEZVRkd6cXFUdmVKUmg3SWNpTlZ5b05MTUFCQ0xjRXh1ZVFjbUxuQ1NNeFlnN3A1bkhYVl9fTHMyd1ZZVXlnb3RmYnNPSFFqcF9WVVdBdVZHSExPTUFNbmtzWm1PZGxqLVBFTFNoZmVKa19vaVB1RnBObkdqX09wVHlsMUhvSG11YWo2eTBHX1hfSGNGQlVoVl92dnlfQmRzWnpPdw?oc=5",
+   "sources": [
+    "USA Today"
+   ],
+   "date": "2026-12-25",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "EU Temporarily Waives Packaging Representative Rule for Low-Volume Cross-Border Sellers",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaWlVNjItLVY0VFo2WWdSc2UzcVpKLW12Q1A2MFNFOVJpWE5TZ2l6eDY3dGFnZzlWdG1uNmJmZHgxb1k5NHdBZW1sYlNqaE9TVXdWNEg1SDB0RHQ0U0oxQ2NnbjNOYkphOWE3dEN4R0paRGFOQjlUTHJOcnZoWnY5VjV0WDBWUERzRnBWTVJOWkpuM2dZZjljTXU3XzY0ZTdwd1lvNk45X3kzV1daVXgtVDJkeGx4bXJXQzlxcU9tSnMzVXNMX2FzRExoWGY2SzTSAdQBQVVfeXFMTTVzM182RkwyODdsTVBJVURxZVo4RHJTWHBCYTh2TE1CNkdqTGZHZHZHY25iTTNfS1B4REN6eVNtTGtHWHFFZEVCc01hTk9mZVNWNGV4T3VxMkhjekdia0x5QWxBei1aa0pRNUJydmpxb1FSYXhKSEZxeEFnOWNYOHk4Z2ZSblExOGpQdksteFBZQ2lwYTZpNHBVbU4xT0M4STFhSm5hTmJZQU1EckdnYy1KV2h5SW9haWRIUjhMU1p5Tjh1NzBWeFl0VUVLMWNRb2lDUy0?oc=5",
+   "sources": [
+    "Vinetur"
+   ],
+   "date": "2026-12-24",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Top Ten Articles of 2026, #10: Dry Cream of Wheat, Rice Pudding Move to Recyclable Paper Pouch",
+   "link": "https://www.packworld.com/flexibles/bagging-pouching/article/22980523/top-ten-articles-of-2026-10-dry-cream-of-wheat-rice-pudding-move-to-recyclable-paper-pouch",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-24",
+   "categories": [
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Flexible"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "European grocery chain NORMA moves its private-label cream of wheat and rice pudding into recyclable paper pouches that provide barrier through a water-based dispersion coating.",
+   "new": false
+  },
+  {
+   "title": "Progressive Planet (TSXV:PLAN) Sees Revenue Climb as Freight and Packaging Costs Erode Earnings",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFNxazdleFdJeG1VQ2l3akdIck9TWnZqTFd0VE5zYkl0WGZ0RUxFc0t3RWdId1RDbW9sOTkwZU5wQ2dyX0M1TXJXWFFiaVpvX3N0NWh6amdDMkdHRFBiblM2dTJNNGZhdHdudVk3cXFFNjFaTWJSUDRDNFBkX3JpeWkzUTVmRXBKdklrcUZnRDN3Rm9FUVBiRG5hUjFZek9TOWtNdHB4cUVta3JUcHVqUjVqaE5JUnpQOXRWM3IwSU1HQ3BMWUNN?oc=5",
+   "sources": [
+    "kalkine.ca"
+   ],
+   "date": "2026-12-24",
+   "categories": [
+    "Financials and earnings"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "2026 packaging trends by the numbers",
+   "link": "https://www.packagingdive.com/news/packaging-industry-2026-year-in-review-by-the-numbers/886668/",
+   "sources": [
+    "Packaging Dive"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Whether looking at EPR budgets, M&A spend or volatile supply chain costs, these were some of the figures that defined packaging in 2026.",
+   "new": false
+  },
+  {
+   "title": "DuPont to acquire Nelipak Healthcare Packaging",
+   "link": "https://www.packagingstrategies.com/articles/106838-dupont-to-acquire-nelipak-healthcare-packaging",
+   "sources": [
+    "Packaging Strategies",
+    "Packaging Dive",
+    "WSJ",
+    "Recycling Today",
+    "Label and Narrow Web",
+    "The Business Journals",
+    "Yahoo Finance",
+    "BigGo Finance"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "M&A and deals"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "After being under private equity, Nelipak is poised to help DuPont grow healthcare to more than 30% of its portfolio by expanding capabilities in medical device packaging designs.",
+   "new": false
+  },
+  {
+   "title": "Mondi proposes closure of a packaging plant in the Netherlands",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObXhSMzYySFAxNUZrN2hjYUdKSlJHNEMtYW5LWlQ5ODV3RkYxS2x5YmhyXzhNVm9qdE15LVdlRmQ5NG1TTEN6Z204dUlsUThfcXI2b2kwd3lHVzA5Z1dUZnZJSDlHalB6RjM5bmsxUVR6bFAzdVRCeDh4bFljZFItXzhXenZYQjhYT2RmNDVXaWI5SHRxb05R?oc=5",
+   "sources": [
+    "EUWID Pulp and Paper"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Disruptions"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [
+    "Mondi"
+   ],
+   "continent": "Europe",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "December in review: Regulatory changes, industry shake-ups & Christmas waste",
+   "link": "https://www.packaginginsights.com/news/packaging-industry-december-2026-news-roundup.html",
+   "sources": [
+    "Packaging Insights"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "December saw major developments in European packaging regulation, with the European Commission (EC) publishing its proposed Circular Economy Act and the European Parliament approving exemptions for small businesses under the Packaging and Packaging Waste Regulation (PPWR). The proposals sparked debate over EPR harmonization, recycled material demand, business compliance costs, and packaging recyclability assessments.",
+   "new": false
+  },
+  {
+   "title": "EU seeks evidence on PPWR single-use packaging restrictions",
+   "link": "https://www.packaginginsights.com/news/eu-ppwr-single-use-restrictions.html",
+   "sources": [
+    "Packaging Insights"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "The European Commission (EC) has launched a call for evidence on certain single-use packaging restrictions that will begin applying from 2030 under the Packaging and Packaging Waste Regulation (PPWR). The call for evidence covers single-use plastic restrictions relating to packaging categories including personal care, HORECA, and fresh fruit segments.",
+   "new": false
+  },
+  {
+   "title": "Daeyang Paper taps Valmet for PM 9 packaging board machine",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWmVwdFh6dElXUnNhenEtVEduQmlCSW1fRnBka29HRGQzLUZyQ3lSN1dmRUdHaGtfeUItRWFja0JOY1hoWTR1djlfNFZWM1dlU2p6RjVvcm05M25SZTFZOEY2ZjBfVTVyY1dtU1piWDl4Sk0?oc=5",
+   "sources": [
+    "Packaging Gateway"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Innovation and new products"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Globe Packaging issues pallet box guidance for UK SMEs",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc09OMGwyZlZXVnRka3NvY3JBUjZjQXNDSmF2ckY5UlVxVkFnbWxiTnlxZjlPZVhxeEZRRXBQS0N4NjJfcl9Fc0xDTHdkeHFvdGZ6dE8xYjNzRGFfYXJRalVTVWJzX1JuaFU0ZGNfNDgzMVp2QzNjU2U1ckw1X0lkQjNJUUg?oc=5",
+   "sources": [
+    "Packaging Gateway"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Financials and earnings"
+   ],
+   "segments": [
+    "Wood/pallets"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Alcoholic and non-alcoholic beverage brands rethink packaging through material innovation",
+   "link": "https://www.packaginginsights.com/news/spirits-non-alcoholic-beverage-packaging-trends.html",
+   "sources": [
+    "Packaging Insights"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Rigid/set-up box"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Driven by shifting consumer expectations, tightening regulations, and rapid innovation in manufacturing, alcoholic beverage brands are looking for alternatives to conventional luxury packaging. Meanwhile, the non-alcoholic sector is turning to glass to create premium experiences. Packaging Insights speaks to Tom Holland’s non-alcoholic beer brand Bero, luxury packaging specialist James Cropper, and Innova Market Insights to learn more about the industry’s trends and the growing demand for…",
+   "new": false
+  },
+  {
+   "title": "Sheard Packaging targets major growth with new investments",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXNnQU1vRHlTWjViTk1kQ1hDaG1oRWlvbXVTaDY5YjZiVlFsN2hCb1QtZElTQUVDcFRtbUk0MU01LVhJeG1fNGdNdlJlcVZzWXpVZVNoYjJrWU1OMUlIV3VkREJoWjNfdHFNdnZiZk5RMUF0MlRWa0x3cW5aTFNoR0Y0QWRtUWNjYXBnYmJLN2p6cW5Ybko4N1E5U1c5QmdObzRLT2dYUUc?oc=5",
+   "sources": [
+    "Print Monthly"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": true
+  },
+  {
+   "title": "How Capsule Innovation Is Shaping Pharmaceutical Packaging - THE PACKMAN",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeGJINUdWTDNyWVZrMm14TTFWZDkweWhwY2VPSGFzZ25uOEl5LWdzNVkwTVNMX0pZOE50WnprNzl0Ym15SE1RVEx5QXVJWWxybWZaMnVXQUNxWWJON2JWMXY2ZFZZTURBQy1JTmUwakliamEydzR6NmRuWlNPcjF1RGs5YWw1eXNJ0gGOAUFVX3lxTE9JMlNUTkZ4NDJUUHQ1QmNUSU1BS1FxYTUwcnpZZUVOX0wzX2plMFp2RTFoRHZmZVFQU3J4UkFVZzJMUVBOcXpCczkzNHphbnB1LTR4b0MtZDltT29XTkdQbEh3Q2I5eTJOeFdZT1dISVdJTHI1SzRyZ0lNZGR6dEpDRWRLN3dLZTRmNGRoVnc?oc=5",
+   "sources": [
+    "the packman"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Innovation and new products"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Toppan Begins Paper-based Blister Packaging Production In Thailand - THE PACKMAN",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRGNVSDhudFpfb3pBcFRuNS1XSW56b1NsNnVfc2xNR2ZTNEs2ZXREUGFNQnZUZ2l4ZVdpOC0tcVJwR1BMRG81ZzhEN1BJSUlScGlaMEhxWTBZa0RIeHpPbTg4U0xJU2dhWnNNYnNmNXdaM2pWQ1ZIMU9JdDJVTHQwMEJDUEt6d3YyclNSSjJXV0JrWmfSAZgBQVVfeXFMTmtaWFlYTFBWQjR6LXRhZkhjSE1PcTEyaEtpZkJFbUl5ZDd1eTltMzYxdWRTMUhCU1hMZjB0NFlVenlpWmkzT3FmRmdnMTZuTFQteUNEam94SkVCWkJTd1Q4YXMzSXBtM3JxLWhTZlR1Ym93OHI0S0V6anJoWWZ3XzIyQzR4Q1hubzR2V0hCZ1lKWmtaaUZXZmU?oc=5",
+   "sources": [
+    "the packman"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Innovation and new products"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [
+    "Toppan"
+   ],
+   "continent": "Asia",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "EPR Through the Produce Lens",
+   "link": "https://www.packagingstrategies.com/articles/106846-epr-through-the-produce-lens",
+   "sources": [
+    "Packaging Strategies"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "North America",
+   "snippet": "At PACK EXPO, I interviewed Lowell Huffman on “EPR Through the Food and Beverage Lens.” Shortly after, Emerald Packaging hosted a webinar on California’s SB 54 law, featuring Kevin Kelly, Isa Glassen, and Jeff Brandenburg discussing its implications.",
+   "new": false
+  },
+  {
+   "title": "Optimizing beverage packaging with caps, closures",
+   "link": "https://www.packagingstrategies.com/articles/106844-optimizing-beverage-packaging-with-caps-closures",
+   "sources": [
+    "Packaging Strategies",
+    "Beverage Industry"
+   ],
+   "date": "2026-12-23",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Beverage closures have become a bigger focus as beverage-makers look to address sustainability goals, as well as consumer needs in their packaging materials.",
+   "new": false
+  },
+  {
+   "title": "Nippon Dynawave Packaging Restarts Fiberline at Longview Pulp and Paper Mill",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFJPWjlGVkNCR2otNmxPNlkxc0FLQWV6SUdtQXNHS0NZcmFTT0d0SFZabmJZT3QzMVFNX2oxT3N2b2hUbUdHaWpRTnhaTFNGdmgtRUZjblA2YTg2Mkd4UVBuZ28tVjhjNWxINUtrSmc3WXhrZnQxRGNqOGsxcm1fb3g1SnlIMHgxZ0ZiOENjSjRqUDZYbkhjSEdhYkZydFpEYUJlcHlkSjBEQ1NGQlZkdG1Wdk5kQQ?oc=5",
+   "sources": [
+    "Paper Industry News"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "SOCO expands cold chain packaging options with biobased gel ice pack materials",
+   "link": "https://www.packagingstrategies.com/articles/106839-soco-expands-cold-chain-packaging-options-with-biobased-gel-ice-pack-materials",
+   "sources": [
+    "Packaging Strategies"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "People and facilities",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "ICEBANK-B10 is made with biobased raw materials, supporting compostable gel ice pack development for food distribution, pharmaceutical logistics and vaccine transportation.",
+   "new": false
+  },
+  {
+   "title": "How Colombia´s State-Owned Caldas Distillery Seals 60 Million Bottles a Year",
+   "link": "https://www.packworld.com/coding-printing-labeling/article/22980505/how-colombias-stateowned-caldas-distillery-seals-60-million-bottles-a-year",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "South America",
+   "snippet": "Inside Colombia´s state-owned liquor Plant: Find out how ILC automated its sealing operations to run 24/7 at 300 bottles/min, and see what other bottlers can learn from their experience.",
+   "new": false
+  },
+  {
+   "title": "Tosca expands reusable packaging options for poultry processors",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVZ6WXVWRkZIcmhTWmtlWFYtZTdERVBMcFlySWVXV1hNODkwVGZqalJPdG9jS29POVRkQ1I5ZUlNemtPMkZoOURlNTFqekV4Q2xjVG5RamlDMllWUjQtNXl1VTlsY2N5ZW1fR0xaOHZnZng3bklkWC1iQUlCVGtjUjVIckdCQm5RZXEySjRaNGFNckhLS0VudFFrU1VlVjZNT2FudWc3TGl4dlAxaWNSTjV2NA?oc=5",
+   "sources": [
+    "The National Provisioner"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "People and facilities",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Containerboard producers hit the reset button in 2026",
+   "link": "https://www.packagingdive.com/news/containerboard-producers-reset-2026-demand-capacity-recovery/886559/",
+   "sources": [
+    "Packaging Dive"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "North America",
+   "snippet": "Geopolitical curveballs contributed to the North American market falling short of a recovery. But wheels are in motion for a more positive 2027, according to analysts from BofA Securities, RaboResearch and Truist Securities.",
+   "new": false
+  },
+  {
+   "title": "How packaging bills fared in the 119th Congress",
+   "link": "https://www.packagingdive.com/news/119th-congress-recycling-packaging-bills/886193/",
+   "sources": [
+    "Packaging Dive"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Recycling proponents scored an end-of-session win with language stemming from the Recycling Infrastructure and Accessibility Act and the Recycling and Composting Accountability Act included in a water resources bill that passed.",
+   "new": false
+  },
+  {
+   "title": "Paul Weiss, Davis Polk steer DuPont’s $1.6bn medical packaging maker buy from Kohlberg",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2cwdjVBNjhqZmtObGgtb1kwV3ZkNkNSaUdrdWxyUkxkS1RmbGJZU29lcDM0YkpOZnhrOXo1TExXSTJSRDhweGtUU2t0TVhLRldSMnNldTBOQ0h2ZDJTWDFTSXY2NmFDM1J5U1FkbG9sUU1nT1k0VDhRdW9DekZ4LWJPMWljUVdQc3BTYldELVNITENmRlNIM2ktMEdIRGlMUkZaaVRWc0x2cVhiSlNKQVRNZXdFUEpsQ3J3X05oMFFZV2J1U0QyWWJ3?oc=5",
+   "sources": [
+    "The Global Legal Post"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Paper packaging industry urges EPR red tape cuts under EU Circular Economy Act",
+   "link": "https://www.packaginginsights.com/news/cepi-eu-circular-economy-act-epr-red-tape.html",
+   "sources": [
+    "Packaging Insights"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "The EU’s Circular Economy Act proposes a digital single-entry point for packaging EPR registration and reporting to reduce administrative burdens for companies operating across EU markets. However, Cepi, a European association representing the paper industry, says that further simplification is needed to ensure that EPR schemes do not become an additional burden for businesses.",
+   "new": false
+  },
+  {
+   "title": "Kohlberg’s $1.6bn Nelipak exit caps over a decade of PE ownership",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTA0TGFzbXdUUWsxZktMM0ZlOFdzTDBHQXVoUWw4RTZJbWpROVNfVVNWb3FwTmtHZmRYZFZicTd0V1JyTWVPQS1xTXVNeVBzOFhRSVJGRGR0V0FlSXlqcy1oVTlneUpMcnpyZHBYVkVnTFZ5dWd3NFViN0FtSHBsNWZyOGdwVmRxR0lVY1JLRmxMNzVPZVM0VklSTzVYdlBPWjZn?oc=5",
+   "sources": [
+    "Alternatives Watch"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "PET Recycling Team Targu Mures’ PET Recycling Facility, Romania",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekhxVHVSUnQ0NFN2bWpWcGlhQ2l3YkcyeGZKUGYzTWhVc18tUGtqTnhzRUVfUVlIODV0TVN5SG5mU0FwRjNxSmNyc0ZERUYyQUhtN0F5SXZhbC1qdm1zNmE3SXBwTUxBWHlvSl9aZnM3aklOTzhPamVCZmhzSjdsaTNBZXNzZ2tadkVUdEVSUkdfS0Nodk1iZ1V4cXpnN3ZneTd1ajEyajc?oc=5",
+   "sources": [
+    "Packaging Gateway"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Burgopak and Primark elevate Christmas gift cards with interactive packaging designs",
+   "link": "https://www.packaginginsights.com/news/burgopak-primark-gift-card-packaging.html",
+   "sources": [
+    "Packaging Insights"
+   ],
+   "date": "2026-12-22",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Flexible"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Packaging design studio Burgopak has partnered with Primark to design playful, interactive packaging for its Christmas gift cards. The colorful solution is created to appeal to both adults and children, elevating the gift card so it feels like a gift in its own right. The collection comprises three designs: a striped shopping bag, a gingerbread house, and a dachshund.",
+   "new": false
+  },
+  {
+   "title": "The Six Priorities for Corrugated Cardboard Packaging Manufacturers in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNXYtZ0dpOTNENEx0NnJWRkE4SXVrWndjbXZheUsza2pwU2ltbmluZGJKTnB6cmJiTEppNWxzdC1TWWVuM3laZHg4Sm1KQjhWVE1jQll0Q0p1ejI2MnFTQkJrem1ybXR5cjRDRklGTWZJMlhZcmZPb1hldmIxbk1lbW5uX2E2c1gydGtzdVJ4bmMta3pRZUJQOS0tR0ducWZVajRubWt4M1dCX0ZlR0ZHVTZKaFYzcUJ1N1E?oc=5",
+   "sources": [
+    "PrintIndustry.news"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Cardboard feet for wood-free pallets by Duthoit",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWk2T2FGR1RMektYdGZGRmpTZjlSdWxjTFQzZFRCOUttY3I5NWZEdEUzZXZ1WjM3aG52Tm1zU0N6TXhUU0RDT0ExMFpJM1FXV0hFYVVhMzlySi1hcC14eGtTWnlxQzZRVVhEVUJjMC0tdFVXaU9UVVN3anlVTFlsZWJCVGpkQ016bF9fOVlidGR3RllU?oc=5",
+   "sources": [
+    "PrintIndustry.news"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Wood/pallets"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "FPI's Trends Report: EPR is Driver in Foodservice Packaging",
+   "link": "https://www.packagingstrategies.com/articles/106843-fpis-2026-trends-report-identifies-extended-producer-responsibility-as-a-driver-in-foodservice-packaging",
+   "sources": [
+    "Packaging Strategies"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "This annual survey collects opinions from companies throughout the foodservice packaging supply chain, including raw material and machinery suppliers, packaging manufacturers, distributors and operators.",
+   "new": false
+  },
+  {
+   "title": "Containerboard, boxboard prices remained flat in December",
+   "link": "https://www.packagingdive.com/news/december-2026-fiber-pricing-containerboard-boxboard-fastmarkets/886324/",
+   "sources": [
+    "Packaging Dive"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Corrugated",
+    "Folding carton"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "Ending a quarter of no price movement, containerboard producers’ net gains for 2026 stand at $170 per ton.",
+   "new": false
+  },
+  {
+   "title": "Government rejects watchdog’s call for PET import tariffs",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEFXMUNkWWdtb21feEpmRk5xbC1hVWkzY1gyc1FBN0ppYWt0cHhpcjA3aTJ3UERWWVdYTWdOTWxrS3QxSkNPczBWNFprckdNMGtsdTZFbzNFaWJseXdTVTE2S1RCTERONDZlNFQ2eVdSSEl4T3F4M1ZPcmtpMHpJdUxISkxWbWZrRWNWMUdNRV9weFpTUFFWTjM3Zw?oc=5",
+   "sources": [
+    "Materials Recycling World"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Disruptions"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Packaging Insights reviews 2026: PPWR, California EPR, market pressures & innovations",
+   "link": "https://www.packaginginsights.com/news/packaging-insights-2026-year-in-review.html",
+   "sources": [
+    "Packaging Insights"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "M&A and deals",
+    "Disruptions",
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [
+    "International Paper",
+    "DS Smith"
+   ],
+   "continent": "Multi",
+   "snippet": "With 2026 drawing to a close, the packaging industry is reflecting on a year of regulatory change, geopolitical tensions, and shifting market conditions, alongside notable advances in packaging innovation. The entry into application of the EU’s Packaging and Packaging Waste Regulation (PPWR), the approval of California’s SB 54 EPR law, and International Paper’s spin-off of its EMEA Packaging business into DS Smith emerged as some of the biggest developments of the year. We look back at the…",
+   "new": false
+  },
+  {
+   "title": "CORE Industrial Partners’ Cohere Beauty acquires Velocity Production and Packaging",
+   "link": "https://www.packagingstrategies.com/articles/106837-core-industrial-partners-cohere-beauty-acquires-velocity-production-and-packaging",
+   "sources": [
+    "Packaging Strategies",
+    "Business Wire"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "M&A and deals"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "With this acquisition, Velocity’s customers will have access to Cohere’s broader research and development, formulation, quality and manufacturing capabilities.",
+   "new": false
+  },
+  {
+   "title": "Why Estée Lauder Predicts Packaging Performance Before Samples Exist",
+   "link": "https://www.packworld.com/industries/other-packaged-goods/cosmetics-personal-care/video/22980415/why-este-lauder-predicts-packaging-performance-before-samples-exist",
+   "sources": [
+    "Packaging World"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "The Estée Lauder Companies' Pam Wong explains how predictive modeling, rheology and materials science help her team anticipate packaging performance early. She also talks about what the move to plastic pump springs means for prestige beauty, where small changes in performance can affect the consumer experience.",
+   "new": false
+  },
+  {
+   "title": "Gerresheimer confirms private equity takeover talks",
+   "link": "https://www.packaginginsights.com/news/gerresheimer-private-equity-takeover-talks.html",
+   "sources": [
+    "Packaging Insights"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "M&A and deals"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [
+    "Gerresheimer"
+   ],
+   "continent": "Europe",
+   "snippet": "Gerresheimer has confirmed that it is in conversation with private equity firms about a potential takeover, with offer prices of around €45 (US$48.17) per share. \"It is the fiduciary duty of the Management Board and Supervisory Board to consider and assess such approaches in the best interest of the company, its shareholders and other stakeholders,\" a company spokesperson tells Packaging Insights .",
+   "new": false
+  },
+  {
+   "title": "DuPont Expands Medical Packaging Business With $1.625 Billion Acquisition",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWU5wZ2syYUFpaUhBTVJ0N0dOOVVSMUZQaUhXd0g4UHJXTVFCNnV5czhWb2xvT0xraWZBVmhNb19BdHZTei1XdTBBdDVMTDlCb1gtTXFFeXZ0NDJUWFd3clRlZmtXWDRHTUZhS2lRS1lwbDBEamE4SjhhdjdCQjg0aTlocFZMcmRwMnh6YlpiTTktTVpjVW00RDhZNnhQX0NhSXVuTmppQS1ia29UWURqWS1KWGFRQXRWdE1IUWNRNmJ5eW83ZVJOUFJR?oc=5",
+   "sources": [
+    "Benzinga",
+    "TradingView"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "M&A and deals",
+    "People and facilities"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Poor packaging puts Christmas deliveries at risk",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkd1NFRKcWZTaVRGZDgxR2xKOGU0R2o2RDVXaDdzU2pDZmJNY3Y3YWpNSTNSRFhORkJZLWsyZTRtd1RrQmFqTlg0ZWZRYXJOdVBmUXgzZjh5Y2JEbWE0YV9fWUhLMHJXMENqVjZYQVEzZkJvVVlFM0p2YVNoYkUwVkFMV0lfRHpxYXJEX1ZkUV9OSms?oc=5",
+   "sources": [
+    "PULPAPERnews.com"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "VPK Packaging supports CCP Hamper Scamper Christmas appeal with donated boxes",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85MWpia2FTX2tVZlIyeHlDZ0o3N3NjalpqM2hjYWRmcEpHQTNoSWVPUlA5ZlVkdVZyT2Q4SU9zdnVVOEx3cmd1TEZn0gFUQVVfeXFMT3gzQXVzazRaOTEwSjRSV2lqeDE5bl9hNm51UzFJdlB6eXlseHBrcmFGSXVkTlFuSFFzb3V4ODBuMlVRTm9yaVQwUUtaM1dpbEs1Q0l6?oc=5",
+   "sources": [
+    "Sustainable Packaging News"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Indonesia prepares mandatory EPR regulations to drive packaging waste reduction",
+   "link": "https://www.packaginginsights.com/news/indonesia-packaging-epr-enforcement.html",
+   "sources": [
+    "Packaging Insights"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Asia",
+   "snippet": "Indonesia plans to integrate mandatory EPR obligations into environmental approvals and reporting requirements. Under the EPR system, producers are responsible for reducing the waste generated by their packaging and ensuring it is properly managed after use. Indonesia’s Ministry of Environment is finalizing the integration of packaging producers’ waste reduction obligations into environmental approvals and reporting requirements.",
+   "new": false
+  },
+  {
+   "title": "European aluminum can recycling hits 76.5% as deposit return schemes expand",
+   "link": "https://www.packaginginsights.com/news/europe-aluminum-can-recycling-rates.html",
+   "sources": [
+    "Packaging Insights"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Innovation and new products",
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Metal"
+   ],
+   "companies": [],
+   "continent": "Europe",
+   "snippet": "Rising aluminum recycling rates, driven by expanding deposit return schemes (DRS), could play a key role in advancing the EU’s climate ambitions and accelerating its transition toward a circular economy, say metal industry organizations. According to new data from European Aluminium and Metal Packaging Europe, aluminum can recycling rates in Europe reached 76.5% in 2024. It also reveals that volumes placed on the market increased by 3.6%, with recycling tonnage rising by 4%.",
+   "new": false
+  },
+  {
+   "title": "How LINDAL is tackling the compressed-gas challenge",
+   "link": "https://www.packagingeurope.com/how-lindal-is-tackling-the-compressed-gas-challenge/",
+   "sources": [
+    "Packaging Europe"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Regulation and sustainability"
+   ],
+   "segments": [
+    "Metal"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "In this edition of the Spotlight, the experts from LINDAL Group discuss how the company supports its clients in the areas of regulation, sustainability and LPG-like spray performance. Aerosol brands are exploring alternative propellants as they respond to regulatory requirements and sustainability objectives while users continue to expect the",
+   "new": false
+  },
+  {
+   "title": "IMA Group acquires UNIFILL, strengthening its vertical thermoforming offering",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1JsLVdEX0E2OXZkZE9XSW12TVkySjlfcC13Y2dLY0ZOcGVOTVhNbGZlc25JQ002eTBQMm1Gc2VEeVU1YldyRUNieTFsZnoxV0g5NXFTXzc4ZUt3cmprZFhpTHVtY28yYW04ZERVUGczUklvR3JSZFctZF9aZE0xOERrRXl5NV8yUy1ucUJtQzN5Mk5ZNF9MOURJLUtSTHJwRmc?oc=5",
+   "sources": [
+    "Manufacturing Chemist"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "M&A and deals"
+   ],
+   "segments": [
+    "Rigid plastic"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  },
+  {
+   "title": "Packsize - On Demand Packaging",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE90dVJONVdnQVB0ZEx3bWJPTjBDV1I0MmI5cHpqSkJkaUV1LUFWbGhPbDVCYzByVFc3ZHhFR3ZiTW55QQ?oc=5",
+   "sources": [
+    "yespress.io"
+   ],
+   "date": "2026-12-21",
+   "categories": [
+    "Other"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": true
+  },
+  {
+   "title": "Pretium Packaging's chapter 11 cases closed after prepackaged plan took effect March 2, 2026",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hWTNmYjExNy00bmJwR1hlaU01RzZSOTZJajQzYm1ZaEk4LWxxTVQyUS1FUHQ0RFUyN3NSWTd5R2JKVHNnbUs4dFdvX09RN0o0SVJzb244YldydVg0ZE9SOHc5bHZhS3FOWG1sSG02NnU?oc=5",
+   "sources": [
+    "ElevenFlo"
+   ],
+   "date": "2026-12-20",
+   "categories": [
+    "Disruptions"
+   ],
+   "segments": [
+    "Other"
+   ],
+   "companies": [],
+   "continent": "Not specified",
+   "snippet": "",
+   "new": false
+  }
+ ]
+}
